@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Paytm Clone</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+<!-- HEADER -->
+<header>
+  <div class="logo">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSYkWthKlCFZZW6TPZRlN1UxtQtvQ2kFk71qg&s" alt="Paytm Logo">
+    <span>❤ UPI</span>
+  </div>
+  <nav>
+    <ul>
+      <li>Recharge & Bills</li>
+      <li>Ticket Booking</li>
+      <li>Payments & Services</li>
+      <li>Paytm for Business</li>
+      <li>Company</li>
+    </ul>
+  </nav>
+  <div class="header-right">
+    <a href="#" class="download">⬇ Download App</a>
+    <button class="signin-btn">Sign In</button>
+  </div>
+</header>
+
+<!-- MAIN SECTION -->
+<section class="services">
+  <div class="card">
+    <h2>Recharges</h2>
+    <div class="icons">
+      <div><i class="fa-solid fa-mobile-screen fa-2x"></i><p>Mobile Recharge</p></div>
+      <div><i class="fa-solid fa-car fa-2x"></i><p>FASTag Recharge</p></div>
+      <div><i class="fa-solid fa-satellite-dish fa-2x"></i><p>DTH Recharge</p></div>
+      <div><i class="fa-solid fa-ellipsis fa-2x"></i><p>View All</p></div>
+    </div>
+    <div class="banner light">
+      <p>Do Mobile Recharge and Win ₹100 cashback. Promo: <b>TAKEITALL</b></p>
+      <button>Recharge Now →</button>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>Bill Payments</h2>
+    <div class="icons">
+      <div><i class="fa-solid fa-bolt fa-2x"></i><p>Electricity Bill</p></div>
+      <div><i class="fa-solid fa-shield fa-2x"></i><p>LIC / Insurance</p></div>
+      <div><i class="fa-solid fa-file-invoice-dollar fa-2x"></i><p>Loan EMI Payment</p></div>
+      <div><i class="fa-solid fa-ellipsis fa-2x"></i><p>View All</p></div>
+    </div>
+    <div class="banner dark">
+      <p>Broadband Recharge Bill due? Pay now & get rewarded</p>
+      <button>Pay Now →</button>
+    </div>
+  </div>
+</section>
+
+<!-- PROMOTIONAL BANNERS -->
+<section class="promo-section">
+  <div class="promo">Swipe left to keep it hush - Hide your past payments</div>
+  <div class="promo">Expense tracking made smarter! Download statement</div>
+  <div class="promo">We do the math, you do the spending!</div>
+</section>
+
+<!-- TRAVEL SECTION -->
+<section class="travel-section">
+  <h2><span class="paytm">paytm</span> travel</h2>
+  <div class="travel-icons">
+    <div><i class="fa-solid fa-plane"></i><p>Flights</p></div>
+    <div><i class="fa-solid fa-bus"></i><p>Bus</p></div>
+    <div><i class="fa-solid fa-train"></i><p>Trains</p></div>
+    <div><i class="fa-solid fa-passport"></i><p>Intl. Flights</p></div>
+  </div>
+
+  <!-- Flight Search Form -->
+  <div class="flight-search">
+    <div class="trip-type">
+      <input type="radio" name="trip" checked> One Way
+      <input type="radio" name="trip"> Round Trip
+    </div>
+    <div class="form-fields">
+      <div>
+        <label>From</label>
+        <p><b>Delhi (DEL)</b></p>
+      </div>
+      <div>
+        <label>To</label>
+        <p><b>Mumbai (BOM)</b></p>
+      </div>
+      <div>
+        <label>Depart</label>
+        <p><b>Fri, 01 Aug 25</b></p>
+      </div>
+      <div>
+        <label>Return</label>
+        <p>Add Return</p>
+      </div>
+      <div>
+        <label>Passenger & Class</label>
+        <p>1 Traveller, Economy</p>
+      </div>
+      <button class="search-btn">Search Flights</button>
+    </div>
+    <div class="special-fares">
+      <p><b>Special Fares (optional)</b></p>
+      <span>Armed Forces</span>
+      <span>Student</span>
+      <span>Senior Citizen</span>
+    </div>
+  </div>
+</section>
+
+</body>
+</html>
