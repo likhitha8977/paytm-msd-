@@ -1,120 +1,224 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Paytm Clone</title>
-<link rel="stylesheet" href="style.css">
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-</head>
-<body>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
 
-<!-- HEADER -->
-<header>
-  <div class="logo">
-    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSYkWthKlCFZZW6TPZRlN1UxtQtvQ2kFk71qg&s" alt="Paytm Logo">
-    <span>❤ UPI</span>
-  </div>
-  <nav>
-    <ul>
-      <li>Recharge & Bills</li>
-      <li>Ticket Booking</li>
-      <li>Payments & Services</li>
-      <li>Paytm for Business</li>
-      <li>Company</li>
-    </ul>
-  </nav>
-  <div class="header-right">
-    <a href="#" class="download">⬇ Download App</a>
-    <button class="signin-btn">Sign In</button>
-  </div>
-</header>
+body {
+  background: #f8f8f8;
+  color: #333;
+}
 
-<!-- MAIN SECTION -->
-<section class="services">
-  <div class="card">
-    <h2>Recharges</h2>
-    <div class="icons">
-      <div><i class="fa-solid fa-mobile-screen fa-2x"></i><p>Mobile Recharge</p></div>
-      <div><i class="fa-solid fa-car fa-2x"></i><p>FASTag Recharge</p></div>
-      <div><i class="fa-solid fa-satellite-dish fa-2x"></i><p>DTH Recharge</p></div>
-      <div><i class="fa-solid fa-ellipsis fa-2x"></i><p>View All</p></div>
-    </div>
-    <div class="banner light">
-      <p>Do Mobile Recharge and Win ₹100 cashback. Promo: <b>TAKEITALL</b></p>
-      <button>Recharge Now →</button>
-    </div>
-  </div>
+/* HEADER */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+  background: #fff;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  position: sticky;
+  top: 0;
+  z-index: 999;
+}
 
-  <div class="card">
-    <h2>Bill Payments</h2>
-    <div class="icons">
-      <div><i class="fa-solid fa-bolt fa-2x"></i><p>Electricity Bill</p></div>
-      <div><i class="fa-solid fa-shield fa-2x"></i><p>LIC / Insurance</p></div>
-      <div><i class="fa-solid fa-file-invoice-dollar fa-2x"></i><p>Loan EMI Payment</p></div>
-      <div><i class="fa-solid fa-ellipsis fa-2x"></i><p>View All</p></div>
-    </div>
-    <div class="banner dark">
-      <p>Broadband Recharge Bill due? Pay now & get rewarded</p>
-      <button>Pay Now →</button>
-    </div>
-  </div>
-</section>
+.logo img {
+  height: 35px;
+}
 
-<!-- PROMOTIONAL BANNERS -->
-<section class="promo-section">
-  <div class="promo">Swipe left to keep it hush - Hide your past payments</div>
-  <div class="promo">Expense tracking made smarter! Download statement</div>
-  <div class="promo">We do the math, you do the spending!</div>
-</section>
+.logo span {
+  font-size: 18px;
+  margin-left: 8px;
+  color: #333;
+}
 
-<!-- TRAVEL SECTION -->
-<section class="travel-section">
-  <h2><span class="paytm">paytm</span> travel</h2>
-  <div class="travel-icons">
-    <div><i class="fa-solid fa-plane"></i><p>Flights</p></div>
-    <div><i class="fa-solid fa-bus"></i><p>Bus</p></div>
-    <div><i class="fa-solid fa-train"></i><p>Trains</p></div>
-    <div><i class="fa-solid fa-passport"></i><p>Intl. Flights</p></div>
-  </div>
+nav ul {
+  display: flex;
+  list-style: none;
+  gap: 20px;
+}
 
-  <!-- Flight Search Form -->
-  <div class="flight-search">
-    <div class="trip-type">
-      <input type="radio" name="trip" checked> One Way
-      <input type="radio" name="trip"> Round Trip
-    </div>
-    <div class="form-fields">
-      <div>
-        <label>From</label>
-        <p><b>Delhi (DEL)</b></p>
-      </div>
-      <div>
-        <label>To</label>
-        <p><b>Mumbai (BOM)</b></p>
-      </div>
-      <div>
-        <label>Depart</label>
-        <p><b>Fri, 01 Aug 25</b></p>
-      </div>
-      <div>
-        <label>Return</label>
-        <p>Add Return</p>
-      </div>
-      <div>
-        <label>Passenger & Class</label>
-        <p>1 Traveller, Economy</p>
-      </div>
-      <button class="search-btn">Search Flights</button>
-    </div>
-    <div class="special-fares">
-      <p><b>Special Fares (optional)</b></p>
-      <span>Armed Forces</span>
-      <span>Student</span>
-      <span>Senior Citizen</span>
-    </div>
-  </div>
-</section>
+nav ul li {
+  font-size: 15px;
+  font-weight: 500;
+  cursor: pointer;
+}
 
-</body>
-</html>
+nav ul li:hover {
+  color: #0076b6;
+}
+
+.header-right {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.download {
+  color: #0076b6;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.signin-btn {
+  background: #002b5c;
+  color: #fff;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+/* MAIN SERVICES */
+.services {
+  display: flex;
+  justify-content: space-around;
+  margin: 30px;
+  gap: 20px;
+}
+
+.card {
+  background: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  width: 45%;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.card h2 {
+  margin-bottom: 15px;
+  font-size: 18px;
+}
+
+.icons {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 15px;
+}
+
+.icons div {
+  text-align: center;
+  color: #555;
+}
+
+.icons i {
+  color: #0076b6;
+  margin-bottom: 8px;
+}
+
+.banner {
+  padding: 12px;
+  border-radius: 8px;
+  text-align: center;
+  margin-top: 10px;
+}
+
+.banner.light {
+  background: #e6f7ff;
+  color: #333;
+}
+
+.banner.dark {
+  background: #002b5c;
+  color: #fff;
+}
+
+.banner button {
+  background: #0076b6;
+  color: #fff;
+  border: none;
+  padding: 6px 12px;
+  margin-top: 8px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+/* PROMO BANNERS */
+.promo-section {
+  display: flex;
+  justify-content: space-around;
+  margin: 20px;
+  gap: 15px;
+}
+
+.promo {
+  background: #e6f7ff;
+  flex: 1;
+  padding: 15px;
+  border-radius: 8px;
+  text-align: center;
+  font-weight: bold;
+}
+
+/* TRAVEL SECTION */
+.travel-section {
+  background: #f0faff;
+  padding: 30px;
+}
+
+.travel-section h2 {
+  text-align: right;
+  margin-bottom: 15px;
+  font-size: 22px;
+}
+
+.travel-section .paytm {
+  color: #00baf2;
+}
+
+.travel-icons {
+  display: flex;
+  justify-content: space-around;
+  margin-bottom: 20px;
+}
+
+.travel-icons div {
+  text-align: center;
+}
+
+.travel-icons i {
+  color: #0076b6;
+  font-size: 22px;
+}
+
+/* FLIGHT SEARCH */
+.flight-search {
+  background: #fff;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.trip-type {
+  margin-bottom: 15px;
+}
+
+.form-fields {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  flex-wrap: wrap;
+  margin-bottom: 15px;
+}
+
+.form-fields div {
+  min-width: 120px;
+}
+
+.search-btn {
+  background: #00baf2;
+  color: #fff;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.special-fares span {
+  background: #e6f7ff;
+  padding: 6px 10px;
+  border-radius: 6px;
+  margin-right: 8px;
+}
